@@ -1,5 +1,6 @@
 import { Routes, Route, Outlet, BrowserRouter } from "react-router-dom";
-import { Home, MainLayout } from "@/components";
+import { MainLayout } from "@/components";
+import { Home } from "@/pages";
 
 const App = () => {
   return (
