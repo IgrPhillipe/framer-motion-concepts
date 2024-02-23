@@ -5,5 +5,5 @@ type MainLayoutProps = {
 };
 
 export const MainLayout = ({ children }: MainLayoutProps) => {
-  return <main className="w-full h-screen">{children}</main>;
+  return <main className="w-full h-fit">{children}</main>;
 };

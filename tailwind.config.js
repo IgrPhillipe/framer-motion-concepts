@@ -3,7 +3,7 @@ export default {
   theme: {
     colors: {
       blue: "#1fb6ff",
-      purple: "#7e5bef",
+      purple: "#9333ea",
       pink: "#ff49db",
       orange: "#ff7849",
       green: "#13ce66",
@@ -14,6 +14,14 @@ export default {
       black: "#000000",
       white: "#ffffff",
     },
-    extend: {},
+    extend: {
+      backgroundSize: {
+        "size-200": "200% 200%",
+      },
+      backgroundPosition: {
+        "pos-0": "0% 0%",
+        "pos-100": "100% 100%",
+      },
+    },
   },
 };
