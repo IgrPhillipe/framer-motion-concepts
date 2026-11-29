@@ -1,14 +1,44 @@
 # Framer Motion Concepts
 
-This project is dedicated to studying and mastering Framer Motion concepts within the realm of React development. It employs Vite for rapid setup, Tailwind CSS for streamlined styling, and Framer Motion for dynamic animations.
+Study project for learning Framer Motion in React. Each core concept lives in its own small demo component, from basic animations to scroll-linked effects.
 
-# Introduction
+## Features
+- Basics of motion: toggling an element in and out with `AnimatePresence` and exit animations
+- Gestures: hover and tap animations with `whileHover` and `whileTap`
+- Animation controls: starting variant animations imperatively with `useAnimationControls`
+- View-based animations: `whileInView` and `useInView`
+- Scroll animations: a scroll progress bar built with `useScroll`, `useSpring` and `useTransform`
 
-Framer Motion is a powerful animation library tailored for React applications, offering an intuitive way to incorporate motion into user interfaces. This project provides a focused environment for deepening understanding and proficiency in Framer Motion, alongside Vite for speedy development configuration and Tailwind CSS for efficient styling.
+## Tech Stack
+- **Frontend:** React 18, Framer Motion 11, React Router 6, Tailwind CSS 3
+- **Tooling:** Vite 5, TypeScript, ESLint, Yarn
 
-# Features
+## Getting Started
 
-Thorough exploration and experimentation of Framer Motion concepts.
-Seamless integration of React, Vite, Tailwind CSS, and Framer Motion.
-Hands-on learning experience with dynamic animations and interactive UI elements.
-Well-documented codebase to aid comprehension and future reference.
+### Prerequisites
+- Node.js, Yarn
+
+### Installation
+```bash
+git clone git@github.com:IgrPhillipe/framer-motion-concepts.git
+cd framer-motion-concepts
+yarn install
+```
+
+### Running
+```bash
+yarn dev
+```
+
+The home page renders one demo at a time; switch demos by uncommenting the component you want in `src/pages/Home/Home.tsx`. Other scripts: `yarn build`, `yarn preview`, `yarn lint`.
+
+## Project Structure
+```text
+src/
+  components/   One folder per concept demo, plus the main layout
+  pages/        Home page that renders the active demo
+  routes/       React Router setup
+```
+
+## Context
+Personal study project from February 2024, focused on practicing Framer Motion concepts.
