@@ -30,7 +30,11 @@ yarn install
 yarn dev
 ```
 
-The home page renders one demo at a time; switch demos by uncommenting the component you want in `src/pages/Home/Home.tsx`. Other scripts: `yarn build`, `yarn preview`, `yarn lint`.
+The home page renders one demo at a time; switch demos by uncommenting the component you want in `src/pages/Home/Home.tsx`.
+
+Other scripts:
+- `yarn build` / `yarn preview`: type-check, build for production and serve the build
+- `yarn lint`: run ESLint
 
 ## Project Structure
 ```text
